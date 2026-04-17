@@ -10,6 +10,7 @@ This project is a RAG-based chatbot that answers questions from government schem
 
 ## Technologies Used
 - Python
+- LLM- LLaMA 3.3 via GRoq cloud
 - LangChain
 - ChromaDB
 - HuggingFace Embeddings
